@@ -22,9 +22,16 @@ The project uses the [White Wine Quality dataset](https://archive.ics.uci.edu/da
 - **Observations:** 4,898
 - **Features:** 11 physicochemical variables
 - **Target:** Wine quality score
-- **Format:** XLSX
+- **Formats:** XLSX and CSV
 
-The dataset file is stored in this repository as [`winequality-white.xlsx`](winequality-white.xlsx).
+The dataset files are stored in this repository as [`winequality-white.xlsx`](winequality-white.xlsx) and [`winequality-white.csv`](winequality-white.csv). The CSV is convenient for loading the data in Google Colab or with pandas.
+
+**Dataset attribution and licence**
+
+The White Wine Quality dataset was obtained from the UCI Machine Learning Repository and is licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0) licence.
+
+- **Dataset authors:** Cortez, P., Cerdeira, A., Almeida, F., Matos, T. and Reis, J. (2009).
+- **Dataset source:** https://doi.org/10.24432/C56S3T
 
 ## Models
 
@@ -35,6 +42,16 @@ The dataset file is stored in this repository as [`winequality-white.xlsx`](wine
 
 ## Results
 
+Testing-set performance for the final experiments:
+
+| Model | Testing MAE | Testing RMSE |
+|---|---:|---:|
+| Baseline | 0.6482 | 0.9151 |
+| Initial Ridge | 0.5974 | 0.7793 |
+| Tuned Ridge | 0.5978 | 0.7798 |
+| Initial random forest | 0.5589 | 0.7275 |
+| Tuned random forest | 0.5589 | 0.7275 |
+
 The model comparison and detailed findings are documented in [`CMP6202_White_Wine_Quality.ipynb`](CMP6202_White_Wine_Quality.ipynb).
 
 ## Project Structure
@@ -42,7 +59,8 @@ The model comparison and detailed findings are documented in [`CMP6202_White_Win
 ```text
 .
 ├── CMP6202_White_Wine_Quality.ipynb  # Analysis and modelling notebook
-├── winequality-white.xlsx            # UCI white wine dataset
+├── winequality-white.csv             # UCI white wine dataset in CSV format
+├── winequality-white.xlsx            # UCI white wine dataset in Excel format
 └── README.md                         # Project documentation
 ```
 
@@ -85,4 +103,4 @@ The analysis uses common Python data science packages, including:
 
 ## License
 
-This project is for educational purposes as part of the CMP6202 Artificial Intelligence and Machine Learning module.
+This project is for educational purposes as part of the CMP6202 Artificial Intelligence and Machine Learning module. The dataset itself is licensed under CC BY 4.0; see the attribution above and the [UCI dataset page](https://archive.ics.uci.edu/dataset/186/wine+quality) for licence terms.
